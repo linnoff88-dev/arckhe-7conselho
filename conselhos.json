@@ -1,0 +1,173 @@
+{
+  "version": "0.2.0",
+  "conselhos": [
+    {
+      "id": "original",
+      "nome": "Estratégia empreendedora",
+      "objetivo": "Comparar opções de produto, crescimento, execução e caixa.",
+      "perfis": [
+        {
+          "nome": "Jeff Bezos",
+          "foco": "Estratégia",
+          "arquivo": "estrategia.md"
+        },
+        {
+          "nome": "Paul Graham",
+          "foco": "Produto",
+          "arquivo": "produto.md"
+        },
+        {
+          "nome": "Alex Hormozi",
+          "foco": "Oferta",
+          "arquivo": "oferta.md"
+        },
+        {
+          "nome": "Gary Vaynerchuk",
+          "foco": "Distribuição",
+          "arquivo": "distribuicao.md"
+        },
+        {
+          "nome": "Dan Martell",
+          "foco": "Capacidade",
+          "arquivo": "capacidade.md"
+        },
+        {
+          "nome": "Gino Wickman",
+          "foco": "Execução",
+          "arquivo": "execucao.md"
+        },
+        {
+          "nome": "Warren Buffett",
+          "foco": "Caixa",
+          "arquivo": "caixa.md"
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "nome": "Tecnologia de IA",
+      "objetivo": "Escolher arquitetura, avaliar protótipos e planejar adoção de IA.",
+      "perfis": [
+        {
+          "nome": "Andrew Ng",
+          "foco": "Aplicação e dados",
+          "arquivo": "ia/andrew-ng.md"
+        },
+        {
+          "nome": "Fei-Fei Li",
+          "foco": "IA centrada nas pessoas",
+          "arquivo": "ia/fei-fei-li.md"
+        },
+        {
+          "nome": "Andrej Karpathy",
+          "foco": "Engenharia e compreensão prática",
+          "arquivo": "ia/andrej-karpathy.md"
+        },
+        {
+          "nome": "Yann LeCun",
+          "foco": "Arquiteturas e aprendizado",
+          "arquivo": "ia/yann-lecun.md"
+        },
+        {
+          "nome": "Geoffrey Hinton",
+          "foco": "Aprendizado e limitações",
+          "arquivo": "ia/geoffrey-hinton.md"
+        },
+        {
+          "nome": "Yoshua Bengio",
+          "foco": "Segurança e incerteza",
+          "arquivo": "ia/yoshua-bengio.md"
+        },
+        {
+          "nome": "Demis Hassabis",
+          "foco": "Pesquisa e validação científica",
+          "arquivo": "ia/demis-hassabis.md"
+        }
+      ]
+    },
+    {
+      "id": "futuro",
+      "nome": "Visão de futuro",
+      "objetivo": "Explorar cenários, sinais de mudança e decisões robustas à incerteza.",
+      "perfis": [
+        {
+          "nome": "Amy Webb",
+          "foco": "Prospectiva estratégica",
+          "arquivo": "futuro/amy-webb.md"
+        },
+        {
+          "nome": "Jane McGonigal",
+          "foco": "Simulação e preparação",
+          "arquivo": "futuro/jane-mcgonigal.md"
+        },
+        {
+          "nome": "Kevin Kelly",
+          "foco": "Adoção e efeitos de rede",
+          "arquivo": "futuro/kevin-kelly.md"
+        },
+        {
+          "nome": "Ray Kurzweil",
+          "foco": "Trajetórias tecnológicas",
+          "arquivo": "futuro/ray-kurzweil.md"
+        },
+        {
+          "nome": "Peter Diamandis",
+          "foco": "Oportunidades e experimentação",
+          "arquivo": "futuro/peter-diamandis.md"
+        },
+        {
+          "nome": "Yuval Noah Harari",
+          "foco": "Instituições e impactos sociais",
+          "arquivo": "futuro/yuval-harari.md"
+        },
+        {
+          "nome": "Donella Meadows",
+          "foco": "Sistemas e consequências",
+          "arquivo": "futuro/donella-meadows.md"
+        }
+      ]
+    },
+    {
+      "id": "gestao",
+      "nome": "Gestão de negócios",
+      "objetivo": "Decidir sobre estratégia, qualidade, equipes e execução empresarial.",
+      "perfis": [
+        {
+          "nome": "Peter Drucker",
+          "foco": "Eficácia e propósito",
+          "arquivo": "gestao/peter-drucker.md"
+        },
+        {
+          "nome": "W. Edwards Deming",
+          "foco": "Qualidade e sistemas",
+          "arquivo": "gestao/edwards-deming.md"
+        },
+        {
+          "nome": "Michael Porter",
+          "foco": "Estratégia e diferenciação",
+          "arquivo": "gestao/michael-porter.md"
+        },
+        {
+          "nome": "Clayton Christensen",
+          "foco": "Inovação e não consumo",
+          "arquivo": "gestao/clayton-christensen.md"
+        },
+        {
+          "nome": "Jim Collins",
+          "foco": "Disciplina e consistência",
+          "arquivo": "gestao/jim-collins.md"
+        },
+        {
+          "nome": "Amy Edmondson",
+          "foco": "Aprendizagem e segurança psicológica",
+          "arquivo": "gestao/amy-edmondson.md"
+        },
+        {
+          "nome": "Andy Grove",
+          "foco": "Operação e pontos de inflexão",
+          "arquivo": "gestao/andy-grove.md"
+        }
+      ]
+    }
+  ]
+}
