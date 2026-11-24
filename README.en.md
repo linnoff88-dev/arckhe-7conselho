@@ -1,14 +1,14 @@
-# 7conselho
+﻿# 7conselho
 
-**[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
+**[PortuguÃªs](README.md) Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)**
 
-[![7conselho](guia/assets/banner-en.jpg)](https://inematds.github.io/7conselho/guia/en/)
+[![7conselho](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
 ## What it is
 
 7conselho is a free agent kit for analyzing decisions with four themed councils: strategy, AI technology, foresight and business management. It is for creators, professionals and managers who need to compare alternatives before acting. Each council brings together seven analytical profiles and a chair who organizes assessments, critiques and a recommendation with conditions. To use it, open the files in an assistant such as Claude Code or Codex through your subscription and describe your decision.
 
-**[Open the user guide](https://inematds.github.io/7conselho/guia/en/)**
+**[Open the user guide](https://linnoff88-dev.github.io/
 
 ## The four councils
 
@@ -47,7 +47,7 @@ My decision is: [describe the case].
 
 Replace `ia` with `original`, `futuro` or `gestao`. Complete [the briefing](templates/briefing.md) (in Portuguese) with alternatives, evidence, budget, deadline and success criteria.
 
-The skill’s single source lives in `skills/7conselho/`. The `.agents/skills/` and `.claude/skills/` folders point to it. If your environment does not recognize these shortcuts, explicitly asking it to read the file above works without a global installation. The skill and agent files are in Portuguese.
+The skillâ€™s single source lives in `skills/7conselho/`. The `.agents/skills/` and `.claude/skills/` folders point to it. If your environment does not recognize these shortcuts, explicitly asking it to read the file above works without a global installation. The skill and agent files are in Portuguese.
 
 ## How it works
 
@@ -62,7 +62,7 @@ Without subagents, the session must disclose that a single agent simulated the p
 
 The session generates `briefing.md`, `rodada-1.md`, `rodada-2.md`, `rodada-3.md` and `relatorio.md` in its own folder within `sessoes/`. Git ignores this folder to avoid publishing private decisions.
 
-The names are thematic inspirations. The real people do not participate in or endorse the assessments. The 21 new profiles include initial public references; the questions and analysis methods are original work, with no promise of reproducing the specialists’ complete work. The seven original profiles are based on the user’s brief.
+The names are thematic inspirations. The real people do not participate in or endorse the assessments. The 21 new profiles include initial public references; the questions and analysis methods are original work, with no promise of reproducing the specialistsâ€™ complete work. The seven original profiles are based on the userâ€™s brief.
 
 Scores are not probabilities. The council can abstain, request data or recommend postponing. It does not automatically execute business actions.
 

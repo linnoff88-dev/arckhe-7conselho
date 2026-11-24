@@ -1,6 +1,6 @@
 ---
 name: 7conselho
-description: Guia de leitura e uso no padrão INEMA dark âmbar, com tema claro.
+description: Guia de leitura e uso no padrÃ£o ARCKHÉ dark Ã¢mbar, com tema claro.
 colors:
   primary: "#E2A23B"
   primary-soft: "#f0c070"
@@ -62,51 +62,51 @@ components:
 
 ## Overview
 
-Referência visual: **guia INEMA dark âmbar**. Documento extraído do HTML de `guia/index.html` em 14/10/2026 e da direção explícita registrada em `PRODUCT.md`. O template `projetos-landing-guia` determina a identidade; este registro não propõe uma identidade nova.
+ReferÃªncia visual: **guia ARCKHÉ dark Ã¢mbar**. Documento extraÃ­do do HTML de `guia/index.html` em 14/10/2026 e da direÃ§Ã£o explÃ­cita registrada em `PRODUCT.md`. O template `projetos-landing-guia` determina a identidade; este registro nÃ£o propÃµe uma identidade nova.
 
-É uma página de leitura e uso, com versões PT/EN/ES: apresenta quatro conselhos de sete perfis e orienta o uso dos arquivos em um assistente. A página não executa IA. A composição combina abertura ilustrada, seções de explicação, perfis em cartões e passos com exemplos copiáveis.
+Ã‰ uma pÃ¡gina de leitura e uso, com versÃµes PT/EN/ES: apresenta quatro conselhos de sete perfis e orienta o uso dos arquivos em um assistente. A pÃ¡gina nÃ£o executa IA. A composiÃ§Ã£o combina abertura ilustrada, seÃ§Ãµes de explicaÃ§Ã£o, perfis em cartÃµes e passos com exemplos copiÃ¡veis.
 
 ## Colors
 
-O âmbar primário marca títulos destacados, links, números e chamadas de ação. O azul céu identifica INEMA.CLUB. Fundos quase pretos, superfícies discretamente mais claras e divisórias sutis sustentam a leitura; texto secundário usa cinza.
+O Ã¢mbar primÃ¡rio marca tÃ­tulos destacados, links, nÃºmeros e chamadas de aÃ§Ã£o. O azul cÃ©u identifica ARCKHÉ AI. Fundos quase pretos, superfÃ­cies discretamente mais claras e divisÃ³rias sutis sustentam a leitura; texto secundÃ¡rio usa cinza.
 
-O tema claro troca os tokens do corpo por fundos claros, texto escuro e acentos mais escuros. Blocos de código continuam escuros. A navegação clara recebe explicitamente `background:rgba(246,247,249,.96)` para manter contraste: esse é o override deliberado ao CSS do template.
+O tema claro troca os tokens do corpo por fundos claros, texto escuro e acentos mais escuros. Blocos de cÃ³digo continuam escuros. A navegaÃ§Ã£o clara recebe explicitamente `background:rgba(246,247,249,.96)` para manter contraste: esse Ã© o override deliberado ao CSS do template.
 
 ## Typography
 
-Sora nos títulos, marca, botões e rótulos; Inter na leitura; JetBrains Mono nos exemplos de uso e caminhos. As fontes são carregadas via Google Fonts, com os fallbacks registrados acima. O título principal é pesado e fluido; subtítulos de seção repetem a família e reduzem a escala. O texto introdutório limita a largura a 34 caracteres; o resumo chega a 74 caracteres.
+Sora nos tÃ­tulos, marca, botÃµes e rÃ³tulos; Inter na leitura; JetBrains Mono nos exemplos de uso e caminhos. As fontes sÃ£o carregadas via Google Fonts, com os fallbacks registrados acima. O tÃ­tulo principal Ã© pesado e fluido; subtÃ­tulos de seÃ§Ã£o repetem a famÃ­lia e reduzem a escala. O texto introdutÃ³rio limita a largura a 34 caracteres; o resumo chega a 74 caracteres.
 
 ## Layout
 
-Conteúdo centralizado, largura máxima de 1160 px e margens internas de 22 px. Abertura em duas colunas proporcionais (1,1/0,9), com distância de 40 px e 74 px de respiro vertical; abaixo de 780 px vira uma coluna com 48 px de respiro. Seções usam 62 px de espaço vertical e divisória inferior.
+ConteÃºdo centralizado, largura mÃ¡xima de 1160 px e margens internas de 22 px. Abertura em duas colunas proporcionais (1,1/0,9), com distÃ¢ncia de 40 px e 74 px de respiro vertical; abaixo de 780 px vira uma coluna com 48 px de respiro. SeÃ§Ãµes usam 62 px de espaÃ§o vertical e divisÃ³ria inferior.
 
-Grades de benefícios e limites se adaptam para duas colunas até 820 px e uma até 540 px. Os quatro conselhos aparecem em cartões largos empilhados. Os passos reservam uma coluna de 46 px para o número e outra flexível para o conteúdo. Código tem rolagem horizontal própria.
+Grades de benefÃ­cios e limites se adaptam para duas colunas atÃ© 820 px e uma atÃ© 540 px. Os quatro conselhos aparecem em cartÃµes largos empilhados. Os passos reservam uma coluna de 46 px para o nÃºmero e outra flexÃ­vel para o conteÃºdo. CÃ³digo tem rolagem horizontal prÃ³pria.
 
-A navegação ocupa 60 px no desktop. Links de seção desaparecem até 760 px; até 520 px, controles quebram para uma segunda linha, preservando idiomas, tema e acesso ao repositório.
+A navegaÃ§Ã£o ocupa 60 px no desktop. Links de seÃ§Ã£o desaparecem atÃ© 760 px; atÃ© 520 px, controles quebram para uma segunda linha, preservando idiomas, tema e acesso ao repositÃ³rio.
 
 ## Elevation & Depth
 
-A profundidade vem sobretudo das superfícies e bordas. A ilustração principal tem sombra `0 30px 80px -30px #000`. A abertura conserva o brilho radial âmbar do template, reduzido à metade no tema claro. A navegação fixa usa transparência e desfoque de 12 px. Cartões comuns não recebem sombra.
+A profundidade vem sobretudo das superfÃ­cies e bordas. A ilustraÃ§Ã£o principal tem sombra `0 30px 80px -30px #000`. A abertura conserva o brilho radial Ã¢mbar do template, reduzido Ã  metade no tema claro. A navegaÃ§Ã£o fixa usa transparÃªncia e desfoque de 12 px. CartÃµes comuns nÃ£o recebem sombra.
 
 ## Shapes
 
-Cantos arredondados moderados distinguem botões, blocos de código, cartões e ilustrações. Bordas de 1 px separam superfícies. Etapas usam números em quadrados arredondados; o fluxo e os rótulos do rodapé usam cápsulas. As imagens conservam sua proporção natural.
+Cantos arredondados moderados distinguem botÃµes, blocos de cÃ³digo, cartÃµes e ilustraÃ§Ãµes. Bordas de 1 px separam superfÃ­cies. Etapas usam nÃºmeros em quadrados arredondados; o fluxo e os rÃ³tulos do rodapÃ© usam cÃ¡psulas. As imagens conservam sua proporÃ§Ã£o natural.
 
 ## Components
 
-- **Botão principal:** fundo âmbar, texto escuro e Sora semibold. A abertura oferece “Começar a usar”; a alternativa tem fundo transparente e borda discreta.
-- **Cartões:** superfície própria, borda sutil e títulos compactos. Os cartões de conselho agrupam perfis, aplicação e exemplo de pedido; não são controles de execução.
-- **Navegação:** marca, INEMA.CLUB azul, PRO, âncoras, idiomas, tema e GitHub. O idioma atual tem fundo âmbar translúcido. Links de seção clareiam no hover; o botão de tema ganha borda âmbar.
-- **Tema:** botão com lua/sol e estado `aria-pressed`; preferência persistida em `localStorage` sob `7conselho-theme`.
-- **Passos e código:** número âmbar à esquerda, instrução à direita e bloco escuro monoespaçado. Não há formulário, chat nem botão para chamar um modelo.
-- **Ilustrações:** banner na abertura e diagrama visual do fluxo; versões por idioma acompanham os textos das páginas.
+- **BotÃ£o principal:** fundo Ã¢mbar, texto escuro e Sora semibold. A abertura oferece â€œComeÃ§ar a usarâ€; a alternativa tem fundo transparente e borda discreta.
+- **CartÃµes:** superfÃ­cie prÃ³pria, borda sutil e tÃ­tulos compactos. Os cartÃµes de conselho agrupam perfis, aplicaÃ§Ã£o e exemplo de pedido; nÃ£o sÃ£o controles de execuÃ§Ã£o.
+- **NavegaÃ§Ã£o:** marca, ARCKHÉ AI azul, PRO, Ã¢ncoras, idiomas, tema e GitHub. O idioma atual tem fundo Ã¢mbar translÃºcido. Links de seÃ§Ã£o clareiam no hover; o botÃ£o de tema ganha borda Ã¢mbar.
+- **Tema:** botÃ£o com lua/sol e estado `aria-pressed`; preferÃªncia persistida em `localStorage` sob `7conselho-theme`.
+- **Passos e cÃ³digo:** nÃºmero Ã¢mbar Ã  esquerda, instruÃ§Ã£o Ã  direita e bloco escuro monoespaÃ§ado. NÃ£o hÃ¡ formulÃ¡rio, chat nem botÃ£o para chamar um modelo.
+- **IlustraÃ§Ãµes:** banner na abertura e diagrama visual do fluxo; versÃµes por idioma acompanham os textos das pÃ¡ginas.
 
 ## Do's and Don'ts
 
-- **Do** preservar o template solicitado, seus tokens, hierarquia e comportamento responsivo nas três línguas.
-- **Do** verificar legibilidade da navegação nos dois temas e conservar o override claro documentado.
-- **Do** manter a distinção visual entre orientação de uso e execução no assistente externo.
-- **Don't** substituir Sora/Inter, cartões arredondados, abertura em duas colunas, brilho radial ou navegação desfocada com base apenas em heurísticas genéricas de estética. São exceções explícitas por adesão ao template escolhido.
-- **Don't** transformar a documentação em proposta de redesign nem inventar estados de componentes não implementados.
+- **Do** preservar o template solicitado, seus tokens, hierarquia e comportamento responsivo nas trÃªs lÃ­nguas.
+- **Do** verificar legibilidade da navegaÃ§Ã£o nos dois temas e conservar o override claro documentado.
+- **Do** manter a distinÃ§Ã£o visual entre orientaÃ§Ã£o de uso e execuÃ§Ã£o no assistente externo.
+- **Don't** substituir Sora/Inter, cartÃµes arredondados, abertura em duas colunas, brilho radial ou navegaÃ§Ã£o desfocada com base apenas em heurÃ­sticas genÃ©ricas de estÃ©tica. SÃ£o exceÃ§Ãµes explÃ­citas por adesÃ£o ao template escolhido.
+- **Don't** transformar a documentaÃ§Ã£o em proposta de redesign nem inventar estados de componentes nÃ£o implementados.
 
-Registro por inspeção estática do código; este documento não constitui validação visual em navegador.
+Registro por inspeÃ§Ã£o estÃ¡tica do cÃ³digo; este documento nÃ£o constitui validaÃ§Ã£o visual em navegador.

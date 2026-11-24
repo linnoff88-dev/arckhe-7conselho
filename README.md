@@ -8,13 +8,13 @@
 
 **[PortuguÃªs](README.md) Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)**
 
-[![7conselho](guia/assets/banner.jpg)](https://inematds.github.io/7conselho/guia/)
+[![7conselho](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## O que Ã©
 
 O 7conselho Ã© um kit gratuito de agentes para analisar decisÃµes com quatro conselhos temÃ¡ticos: estratÃ©gia, tecnologia de IA, visÃ£o de futuro e gestÃ£o de negÃ³cios. Serve para criadores, profissionais e gestores que precisam comparar alternativas antes de agir. Cada conselho reÃºne sete perfis de anÃ¡lise e um presidente que organiza pareceres, crÃ­ticas e uma recomendaÃ§Ã£o com condiÃ§Ãµes. Para usar, abra os arquivos em um assistente como Claude Code ou Codex, pela sua assinatura, e descreva a decisÃ£o.
 
-**[Abrir o guia de uso](https://inematds.github.io/7conselho/guia/)**
+**[Abrir o guia de uso](https://linnoff88-dev.github.io/
 
 ## Os quatro conselhos
 
