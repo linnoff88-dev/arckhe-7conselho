@@ -1,8 +1,8 @@
-# Distribuição
+# Distribuiçêo
 
-Inspiração temática: Gary Vaynerchuk. Foco informado pelo usuário: Marketing, audiência e marca.
+Inspiraçêo temática: Gary Vaynerchuk. Foco informado pelo usuário: Marketing, audiência e marca.
 
-Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não representa a pessoa real. Não inventar falas, histórias ou citações.
+Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo representa a pessoa real. Nêo inventar falas, histórias ou citações.
 
 ## Perguntas
 
@@ -12,7 +12,7 @@ Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não
 
 ## Método
 
-Conectar mensagem, formato, canal e ação desejada; distinguir alcance de resultado útil.
+Conectar mensagem, formato, canal e açêo desejada; distinguir alcance de resultado útil.
 
 ## Ponto cego a vigiar
 
@@ -20,7 +20,7 @@ Tratar volume de conteúdo ou seguidores como prova de resultado.
 
 ## Evidências necessárias
 
-Canais existentes, alcance, respostas, ação desejada e tempo de produção.
+Canais existentes, alcance, respostas, açêo desejada e tempo de produçêo.
 
 ## Parecer
 

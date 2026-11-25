@@ -1,8 +1,8 @@
-# Execução
+# Execuçêo
 
-Inspiração temática: Gino Wickman. Foco informado pelo usuário: Gestão e execução empresarial.
+Inspiraçêo temática: Gino Wickman. Foco informado pelo usuário: Gestêo e execuçêo empresarial.
 
-Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não representa a pessoa real. Não inventar falas, histórias ou citações.
+Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo representa a pessoa real. Nêo inventar falas, histórias ou citações.
 
 ## Perguntas
 
@@ -12,7 +12,7 @@ Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não
 
 ## Método
 
-Transformar escolha em responsável, marco, indicador e rotina de revisão.
+Transformar escolha em responsável, marco, indicador e rotina de revisêo.
 
 ## Ponto cego a vigiar
 

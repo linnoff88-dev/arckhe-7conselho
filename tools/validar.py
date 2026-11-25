@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validação estrutural local, sem rede ou chamadas de modelos."""
+"""Validaçêo estrutural local, sem rede ou chamadas de modelos."""
 import json
 import re
 from collections import Counter

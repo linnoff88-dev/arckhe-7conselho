@@ -1,6 +1,6 @@
 ﻿# 7conselho
 
-**[PortuguÃªs](README.md) Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)**
+**[Português](README.md) Â· [English](README.en.md) Â· [Espaê±ol](README.es.md)**
 
 [![7conselho](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
