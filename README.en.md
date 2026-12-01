@@ -2,13 +2,13 @@
 
 **[Português](README.md) Â· [English](README.en.md) Â· [Espaê±ol](README.es.md)**
 
-[![7conselho](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![7conselho](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-7conselho/
 
 ## What it is
 
 7conselho is a free agent kit for analyzing decisions with four themed councils: strategy, AI technology, foresight and business management. It is for creators, professionals and managers who need to compare alternatives before acting. Each council brings together seven analytical profiles and a chair who organizes assessments, critiques and a recommendation with conditions. To use it, open the files in an assistant such as Claude Code or Codex through your subscription and describe your decision.
 
-**[Open the user guide](https://linnoff88-dev.github.io/
+**[Open the user guide](https://linnoff88-dev.github.io/arckhe-7conselho/
 
 ## The four councils
 
@@ -41,13 +41,13 @@ Make decisions on strategy, quality, teams and business execution.
 Download the project, open the folder in your assistant and send:
 
 ```text
-Read skills/7conselho/SKILL.md and lead the ia council.
+Read skills/arckhe-7conselho/SKILL.md and lead the ia council.
 My decision is: [describe the case].
 ```
 
 Replace `ia` with `original`, `futuro` or `gestao`. Complete [the briefing](templates/briefing.md) (in Portuguese) with alternatives, evidence, budget, deadline and success criteria.
 
-The skillâ€™s single source lives in `skills/7conselho/`. The `.agents/skills/` and `.claude/skills/` folders point to it. If your environment does not recognize these shortcuts, explicitly asking it to read the file above works without a global installation. The skill and agent files are in Portuguese.
+The skillâ€™s single source lives in `skills/arckhe-7conselho/`. The `.agents/skills/` and `.claude/skills/` folders point to it. If your environment does not recognize these shortcuts, explicitly asking it to read the file above works without a global installation. The skill and agent files are in Portuguese.
 
 ## How it works
 

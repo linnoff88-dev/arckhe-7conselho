@@ -43,7 +43,7 @@ def main():
     for board in data['conselhos']:
         assert len(board['perfis']) == 7, board['id']
         for profile in board['perfis']:
-            path = ROOT / 'skills/7conselho/references' / profile['arquivo']
+            path = ROOT / 'skills/arckhe-7conselho/references' / profile['arquivo']
             assert path.is_file(), path
             assert profile['nome'] in path.read_text(), profile
             profiles.append(profile['nome'])
@@ -73,7 +73,7 @@ def main():
         for suffix in ('README.md', 'README.en.md', 'README.es.md'):
             assert (ROOT / suffix).is_file(), suffix
     for runtime in ('.agents', '.claude'):
-        assert (ROOT / runtime / 'skills/7conselho/SKILL.md').is_file()
+        assert (ROOT / runtime / 'skills/arckhe-7conselho/SKILL.md').is_file()
     print('OK: 4 conselhos, 28 perfis, referências locais e 3 guias com recursos válidos.')
 
 

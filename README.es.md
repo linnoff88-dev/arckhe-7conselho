@@ -2,13 +2,13 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![7conselho](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![7conselho](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-7conselho/
 
 ## Qué es
 
 7conselho es un kit gratuito de agentes para analizar decisiones con cuatro consejos temáticos: estrategia, tecnología de IA, visión de futuro y gestión empresarial. Está dirigido a creadores, profesionales y responsables de gestión que necesitan comparar alternativas antes de actuar. Cada consejo reúne siete perfiles de análisis y un presidente que organiza opiniones, críticas y una recomendación con condiciones. Para usarlo, abre los archivos en un asistente como Claude Code o Codex, mediante tu suscripción, y describe la decisión.
 
-**[Abrir la guía de uso](https://linnoff88-dev.github.io/
+**[Abrir la guía de uso](https://linnoff88-dev.github.io/arckhe-7conselho/
 
 ## Los cuatro consejos
 
@@ -41,13 +41,13 @@ Decidir sobre estrategia, calidad, equipos y ejecución empresarial.
 Descarga el proyecto, abre la carpeta en el asistente y envía:
 
 ```text
-Lee skills/7conselho/SKILL.md y dirige el consejo ia.
+Lee skills/arckhe-7conselho/SKILL.md y dirige el consejo ia.
 Mi decisión es: [describe el caso].
 ```
 
 Sustituye `ia` por `original`, `futuro` o `gestao`. Completa [el briefing](templates/briefing.md) (en portugués) con alternativas, evidencias, presupuesto, plazo y criterios de éxito.
 
-La fuente única de la skill está en `skills/7conselho/` (en portugués). Las carpetas `.agents/skills/` y `.claude/skills/` apuntan a ella. Si el entorno no reconoce estos accesos directos, la petición explícita de leer el archivo anterior funciona sin instalación global.
+La fuente única de la skill está en `skills/arckhe-7conselho/` (en portugués). Las carpetas `.agents/skills/` y `.claude/skills/` apuntan a ella. Si el entorno no reconoce estos accesos directos, la petición explícita de leer el archivo anterior funciona sin instalación global.
 
 ## Cómo funciona
 

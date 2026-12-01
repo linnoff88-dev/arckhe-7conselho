@@ -2,21 +2,21 @@
 name: 7conselho
 description: Guia de leitura e uso no padrêÂ£o ARCKHê dark êÂ¢mbar, com tema claro.
 colors:
-  primary: "#E2A23B"
-  primary-soft: "#f0c070"
-  club-sky: "#38bdf8"
-  background: "#0c0c10"
-  background-secondary: "#14141b"
-  card: "#16161e"
-  line: "#272730"
-  text: "#e9e9ee"
-  muted: "#9a9aa6"
-  light-background: "#f6f7f9"
+  primary: "#6C67BD"
+  primary-soft: "#AA85B1"
+  club-sky: "#697B93"
+  background: "#0a0a14"
+  background-secondary: "#14141f"
+  card: "#1a1a2e"
+  line: "#26263a"
+  text: "#e8e6e0"
+  muted: "#9a97a8"
+  light-background: "#0a0a14"
   light-card: "#ffffff"
   light-text: "#1a1a22"
   light-muted: "#5b5b68"
-  light-primary: "#b9791d"
-  light-club-sky: "#0369a1"
+  light-primary: "#6C67BD"
+  light-club-sky: "#697B93"
 typography:
   display:
     fontFamily: "Sora, sans-serif"

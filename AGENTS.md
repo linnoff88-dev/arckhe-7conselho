@@ -1,6 +1,6 @@
 # 7conselho
 
-Leia README.md antes de alterar o projeto. A fonte do agente é skills/7conselho/SKILL.md; os perfis ficam em references dentro dessa skill. A composiçêo dos quatro conselhos está em conselhos.json e references/conselhos.md.
+Leia README.md antes de alterar o projeto. A fonte do agente é skills/arckhe-7conselho/SKILL.md; os perfis ficam em references dentro dessa skill. A composiçêo dos quatro conselhos está em conselhos.json e references/conselhos.md.
 
 Use a assinatura do assistente. Nêo chamar APIs de modelos nem carregar credenciais. Nêo apresentar os perfis como especialistas reais ou como uma base documental já pesquisada.
 
