@@ -2,13 +2,13 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![7conselho](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-7conselho/guia/)
+[![7conselho](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-7conselho/guia/index.html)
 
 ## O que é
 
 O 7conselho é um kit gratuito de agentes para analisar decisões com quatro conselhos temáticos: estratégia, tecnologia de IA, visão de futuro e gestão de negócios. Serve para criadores, profissionais e gestores que precisam comparar alternativas antes de agir. Cada conselho reúne sete perfis de análise e um presidente que organiza pareceres, críticas e uma recomendação com condições. Para usar, abra os arquivos em um assistente como Claude Code ou Codex, pela sua assinatura, e descreva a decisão.
 
-**[Abrir o guia de uso](https://linnoff88-dev.github.io/arckhe-7conselho/guia/)**
+**[Abrir o guia de uso](https://linnoff88-dev.github.io/arckhe-7conselho/guia/index.html)**
 
 ## Os quatro conselhos
 
