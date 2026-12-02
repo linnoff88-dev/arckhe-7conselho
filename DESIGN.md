@@ -1,6 +1,6 @@
 ---
 name: 7conselho
-description: Guia de leitura e uso no padrêÂ£o ARCKHê dark êÂ¢mbar, com tema claro.
+description: Guia de leitura e uso no padrêÂ£o ARCKHÉ dark êÂ¢mbar, com tema claro.
 colors:
   primary: "#6C67BD"
   primary-soft: "#AA85B1"
@@ -62,13 +62,13 @@ components:
 
 ## Overview
 
-ReferêÂªncia visual: **guia ARCKHê dark êÂ¢mbar**. Documento extraêÂ­do do HTML de `guia/index.html` em 14/10/2026 e da direêÂ§êÂ£o explêÂ­cita registrada em `PRODUCT.md`. O template `projetos-landing-guia` determina a identidade; este registro nêÂ£o propêÂµe uma identidade nova.
+ReferêÂªncia visual: **guia ARCKHÉ dark êÂ¢mbar**. Documento extraêÂ­do do HTML de `guia/index.html` em 14/10/2026 e da direêÂ§êÂ£o explêÂ­cita registrada em `PRODUCT.md`. O template `projetos-landing-guia` determina a identidade; este registro nêÂ£o propêÂµe uma identidade nova.
 
 êâ° uma pêÂ¡gina de leitura e uso, com versêÂµes PT/EN/ES: apresenta quatro conselhos de sete perfis e orienta o uso dos arquivos em um assistente. A pêÂ¡gina nêÂ£o executa IA. A composiêÂ§êÂ£o combina abertura ilustrada, seêÂ§êÂµes de explicaêÂ§êÂ£o, perfis em cartêÂµes e passos com exemplos copiêÂ¡veis.
 
 ## Colors
 
-O êÂ¢mbar primêÂ¡rio marca têÂ­tulos destacados, links, nêÂºmeros e chamadas de aêÂ§êÂ£o. O azul cêÂ©u identifica ARCKHê AI. Fundos quase pretos, superfêÂ­cies discretamente mais claras e divisêÂ³rias sutis sustentam a leitura; texto secundêÂ¡rio usa cinza.
+O êÂ¢mbar primêÂ¡rio marca têÂ­tulos destacados, links, nêÂºmeros e chamadas de aêÂ§êÂ£o. O azul cêÂ©u identifica ARCKHÉ AI. Fundos quase pretos, superfêÂ­cies discretamente mais claras e divisêÂ³rias sutis sustentam a leitura; texto secundêÂ¡rio usa cinza.
 
 O tema claro troca os tokens do corpo por fundos claros, texto escuro e acentos mais escuros. Blocos de cêÂ³digo continuam escuros. A navegaêÂ§êÂ£o clara recebe explicitamente `background:rgba(246,247,249,.96)` para manter contraste: esse êÂ© o override deliberado ao CSS do template.
 
@@ -96,7 +96,7 @@ Cantos arredondados moderados distinguem botêÂµes, blocos de cêÂ³digo,
 
 - **BotêÂ£o principal:** fundo êÂ¢mbar, texto escuro e Sora semibold. A abertura oferece ê¢â¬ÅComeêÂ§ar a usarê¢â¬Â; a alternativa tem fundo transparente e borda discreta.
 - **CartêÂµes:** superfêÂ­cie prêÂ³pria, borda sutil e têÂ­tulos compactos. Os cartêÂµes de conselho agrupam perfis, aplicaêÂ§êÂ£o e exemplo de pedido; nêÂ£o sêÂ£o controles de execuêÂ§êÂ£o.
-- **NavegaêÂ§êÂ£o:** marca, ARCKHê AI azul, PRO, êÂ¢ncoras, idiomas, tema e GitHub. O idioma atual tem fundo êÂ¢mbar translêÂºcido. Links de seêÂ§êÂ£o clareiam no hover; o botêÂ£o de tema ganha borda êÂ¢mbar.
+- **NavegaêÂ§êÂ£o:** marca, ARCKHÉ AI azul, PRO, êÂ¢ncoras, idiomas, tema e GitHub. O idioma atual tem fundo êÂ¢mbar translêÂºcido. Links de seêÂ§êÂ£o clareiam no hover; o botêÂ£o de tema ganha borda êÂ¢mbar.
 - **Tema:** botêÂ£o com lua/sol e estado `aria-pressed`; preferêÂªncia persistida em `localStorage` sob `7conselho-theme`.
 - **Passos e cêÂ³digo:** nêÂºmero êÂ¢mbar êÂ  esquerda, instruêÂ§êÂ£o êÂ  direita e bloco escuro monoespaêÂ§ado. NêÂ£o hêÂ¡ formulêÂ¡rio, chat nem botêÂ£o para chamar um modelo.
 - **IlustraêÂ§êÂµes:** banner na abertura e diagrama visual do fluxo; versêÂµes por idioma acompanham os textos das pêÂ¡ginas.
