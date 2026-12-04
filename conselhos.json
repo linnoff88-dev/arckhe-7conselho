@@ -4,7 +4,7 @@
     {
       "id": "original",
       "nome": "Estratégia empreendedora",
-      "objetivo": "Comparar opções de produto, crescimento, execuçêo e caixa.",
+      "objetivo": "Comparar opções de produto, crescimento, execução e caixa.",
       "perfis": [
         {
           "nome": "Jeff Bezos",
@@ -23,7 +23,7 @@
         },
         {
           "nome": "Gary Vaynerchuk",
-          "foco": "Distribuiçêo",
+          "foco": "Distribuição",
           "arquivo": "distribuicao.md"
         },
         {
@@ -33,7 +33,7 @@
         },
         {
           "nome": "Gino Wickman",
-          "foco": "Execuçêo",
+          "foco": "Execução",
           "arquivo": "execucao.md"
         },
         {
@@ -46,11 +46,11 @@
     {
       "id": "ia",
       "nome": "Tecnologia de IA",
-      "objetivo": "Escolher arquitetura, avaliar protótipos e planejar adoçêo de IA.",
+      "objetivo": "Escolher arquitetura, avaliar protótipos e planejar adoção de IA.",
       "perfis": [
         {
           "nome": "Andrew Ng",
-          "foco": "Aplicaçêo e dados",
+          "foco": "Aplicação e dados",
           "arquivo": "ia/andrew-ng.md"
         },
         {
@@ -60,7 +60,7 @@
         },
         {
           "nome": "Andrej Karpathy",
-          "foco": "Engenharia e compreensêo prática",
+          "foco": "Engenharia e compreensão prática",
           "arquivo": "ia/andrej-karpathy.md"
         },
         {
@@ -80,14 +80,14 @@
         },
         {
           "nome": "Demis Hassabis",
-          "foco": "Pesquisa e validaçêo científica",
+          "foco": "Pesquisa e validação científica",
           "arquivo": "ia/demis-hassabis.md"
         }
       ]
     },
     {
       "id": "futuro",
-      "nome": "Visêo de futuro",
+      "nome": "Visão de futuro",
       "objetivo": "Explorar cenários, sinais de mudança e decisões robustas à incerteza.",
       "perfis": [
         {
@@ -97,12 +97,12 @@
         },
         {
           "nome": "Jane McGonigal",
-          "foco": "Simulaçêo e preparaçêo",
+          "foco": "Simulação e preparação",
           "arquivo": "futuro/jane-mcgonigal.md"
         },
         {
           "nome": "Kevin Kelly",
-          "foco": "Adoçêo e efeitos de rede",
+          "foco": "Adoção e efeitos de rede",
           "arquivo": "futuro/kevin-kelly.md"
         },
         {
@@ -112,7 +112,7 @@
         },
         {
           "nome": "Peter Diamandis",
-          "foco": "Oportunidades e experimentaçêo",
+          "foco": "Oportunidades e experimentação",
           "arquivo": "futuro/peter-diamandis.md"
         },
         {
@@ -129,8 +129,8 @@
     },
     {
       "id": "gestao",
-      "nome": "Gestêo de negócios",
-      "objetivo": "Decidir sobre estratégia, qualidade, equipes e execuçêo empresarial.",
+      "nome": "Gestão de negócios",
+      "objetivo": "Decidir sobre estratégia, qualidade, equipes e execução empresarial.",
       "perfis": [
         {
           "nome": "Peter Drucker",
@@ -144,12 +144,12 @@
         },
         {
           "nome": "Michael Porter",
-          "foco": "Estratégia e diferenciaçêo",
+          "foco": "Estratégia e diferenciação",
           "arquivo": "gestao/michael-porter.md"
         },
         {
           "nome": "Clayton Christensen",
-          "foco": "Inovaçêo e nêo consumo",
+          "foco": "Inovação e não consumo",
           "arquivo": "gestao/clayton-christensen.md"
         },
         {
@@ -164,7 +164,7 @@
         },
         {
           "nome": "Andy Grove",
-          "foco": "Operaçêo e pontos de inflexêo",
+          "foco": "Operação e pontos de inflexão",
           "arquivo": "gestao/andy-grove.md"
         }
       ]

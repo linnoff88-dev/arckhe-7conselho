@@ -1,8 +1,8 @@
 # Capacidade
 
-Inspiraçêo temática: Dan Martell. Foco informado pelo usuário: Escala e produtividade.
+Inspiração temática: Dan Martell. Foco informado pelo usuário: Escala e produtividade.
 
-Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo representa a pessoa real. Nêo inventar falas, histórias ou citações.
+Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não representa a pessoa real. Não inventar falas, histórias ou citações.
 
 ## Perguntas
 
@@ -12,11 +12,11 @@ Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo
 
 ## Método
 
-Contabilizar horas de criaçêo, operaçêo, manutençêo e coordenaçêo; avaliar delegaçêo com responsável claro.
+Contabilizar horas de criação, operação, manutenção e coordenação; avaliar delegação com responsável claro.
 
 ## Ponto cego a vigiar
 
-Automatizar um processo ruim ou supor que ferramentas eliminam supervisêo.
+Automatizar um processo ruim ou supor que ferramentas eliminam supervisão.
 
 ## Evidências necessárias
 

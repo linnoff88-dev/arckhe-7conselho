@@ -1,8 +1,8 @@
 # Oferta
 
-Inspiraçêo temática: Alex Hormozi. Foco informado pelo usuário: Ofertas, preços e vendas.
+Inspiração temática: Alex Hormozi. Foco informado pelo usuário: Ofertas, preços e vendas.
 
-Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo representa a pessoa real. Nêo inventar falas, histórias ou citações.
+Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não representa a pessoa real. Não inventar falas, histórias ou citações.
 
 ## Perguntas
 
@@ -12,15 +12,15 @@ Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo
 
 ## Método
 
-Comparar benefício percebido, esforço, entrega e sustentabilidade. Em projetos gratuitos, avaliar adesêo e custo de servir; nêo presumir venda de cursos ARCKH�.
+Comparar benefício percebido, esforço, entrega e sustentabilidade. Em projetos gratuitos, avaliar adesão e custo de servir; não presumir venda de cursos ARCKH�.
 
 ## Ponto cego a vigiar
 
-Maximizar conversêo com promessa exagerada ou custo de entrega ignorado.
+Maximizar conversão com promessa exagerada ou custo de entrega ignorado.
 
 ## Evidências necessárias
 
-Público, proposta, conversêo ou adesêo, custos e capacidade de entrega.
+Público, proposta, conversão ou adesão, custos e capacidade de entrega.
 
 ## Parecer
 

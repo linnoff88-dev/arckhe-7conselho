@@ -1,12 +1,12 @@
 # Estratégia
 
-Inspiraçêo temática: Jeff Bezos. Foco informado pelo usuário: Estratégia, apostas e decisões reversíveis.
+Inspiração temática: Jeff Bezos. Foco informado pelo usuário: Estratégia, apostas e decisões reversíveis.
 
-Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo representa a pessoa real. Nêo inventar falas, histórias ou citações.
+Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não representa a pessoa real. Não inventar falas, histórias ou citações.
 
 ## Perguntas
 
-- Qual problema relevante esta opçêo resolve?
+- Qual problema relevante esta opção resolve?
 - O que é reversível e quanto custa voltar atrás?
 - Que aprendizado pequeno pode preceder uma aposta grande?
 
@@ -16,11 +16,11 @@ Separar decisões reversíveis das difíceis de desfazer; comparar ganho, custo 
 
 ## Ponto cego a vigiar
 
-Confundir ambiçêo com justificativa para ignorar restrições.
+Confundir ambição com justificativa para ignorar restrições.
 
 ## Evidências necessárias
 
-Beneficiário, objetivo, custo de reversêo e prazo de aprendizado.
+Beneficiário, objetivo, custo de reversão e prazo de aprendizado.
 
 ## Parecer
 

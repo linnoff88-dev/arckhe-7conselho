@@ -1,8 +1,8 @@
 # Produto
 
-Inspiraçêo temática: Paul Graham. Foco informado pelo usuário: Produtos, demanda e crescimento.
+Inspiração temática: Paul Graham. Foco informado pelo usuário: Produtos, demanda e crescimento.
 
-Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Nêo representa a pessoa real. Nêo inventar falas, histórias ou citações.
+Status das fontes: perfil autoral inicial; sem acervo primário pesquisado. Não representa a pessoa real. Não inventar falas, histórias ou citações.
 
 ## Perguntas
 
@@ -20,7 +20,7 @@ Generalizar uma amostra pequena ou aplicar lógica de startup a qualquer projeto
 
 ## Evidências necessárias
 
-Uso real, entrevistas, retençêo e alternativas atuais do público.
+Uso real, entrevistas, retenção e alternativas atuais do público.
 
 ## Parecer
 

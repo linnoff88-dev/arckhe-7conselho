@@ -1,6 +1,6 @@
-# Decisêo para o 7conselho
+# Decisão para o 7conselho
 
-- Decisêo:
+- Decisão:
 - Objetivo e métrica de sucesso:
 - Alternativa A:
 - Alternativa B:
@@ -11,5 +11,5 @@
 - Equipe e horas disponíveis:
 - Restrições inegociáveis:
 - Preferência atual e motivos (o presidente retém até terminar a rodada 1):
-- Critérios de comparaçêo e pesos, se houver:
-- O que ainda nêo sabemos:
+- Critérios de comparação e pesos, se houver:
+- O que ainda não sabemos:
