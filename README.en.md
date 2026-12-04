@@ -2,7 +2,7 @@
 
 **[Português](README.md) Â· [English](README.en.md) Â· [Espaê±ol](README.es.md)**
 
-[![7conselho](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-7conselho/
+[![7conselho](https://linnoff88-dev.github.io/arckhe-7conselho/guia/)](https://linnoff88-dev.github.io/arckhe-7conselho/
 
 ## What it is
 
