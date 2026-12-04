@@ -1,15 +1,46 @@
-<!DOCTYPE html><html lang="en"><head><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>7conselho â€” Four councils. Seven perspectives. Your decision.</title><meta name="description" content="Four agent councils for decisions on strategy, AI, the future and management. Meet the 28 profiles and learn to use the free kit."><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-7conselho/" 
+<!DOCTYPE html><html lang="en"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>7conselho â€” Four councils. Seven perspectives. Your decision.</title><meta name="description" content="Four agent councils for decisions on strategy, AI, the future and management. Meet the 28 profiles and learn to use the free kit."><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-7conselho/" 
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-7conselho/" 
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-7conselho/" 
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
 :root{
 --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
---txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+--txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; 
 color-scheme:dark;
 }
 body.light{
 --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
---txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+--txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; 
 color-scheme:light;
 }
 body.light .hero .glow{opacity:.5}
@@ -31,13 +62,13 @@ nav .brand .emoji{font-size:1.25rem}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .ARCKHÉ:hover{filter:brightness(1.15)}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro:hover{filter:brightness(1.15)}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
-.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
+.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(108,103,189,.12)}
 .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
 .tgl:hover{border-color:var(--amb)}
 .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
@@ -45,7 +76,7 @@ nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
 @media(max-width:760px){nav .links a.sec{display:none}}
 @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(226,162,59,.22),transparent 70%);pointer-events:none}
+.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(108,103,189,.22),transparent 70%);pointer-events:none}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
 .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
 .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
@@ -65,7 +96,7 @@ section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .card h3{font-size:1.05rem;margin-bottom:.4em}
 .card p{color:var(--mut);font-size:.92rem;margin:0}
-.num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(226,162,59,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
+.num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(108,103,189,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
 .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
 .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
@@ -90,8 +121,8 @@ p code,li code,td code{overflow-wrap:anywhere}
 footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
 .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 body.light nav{background:rgba(246,247,249,.96)}
-</style><link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-7conselho/" 
-</head><body><nav aria-label="Main navigation"><div class="wrap"><a class="brand" href="#top"><span class="emoji">◉</span> 7conselho</a><span class="sep">|</span><span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span><div class="links"><a class="sec" href="#conselhos">Councils</a><a class="sec" href="#guia">How to use</a><span class="lang" aria-label="Language"><a href="../" lang="pt-BR">PT</a><a class="on" href="./" lang="en">EN</a><a href="../es/" lang="es">ES</a></span><button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-7conselho" target="_blank" rel="noopener">GitHub</a></div></div></nav><header class="hero" id="top"><div class="glow"></div><div class="wrap"><div><span class="chip">Free kit · four AI councils</span><h1>Put your decision<br>up for <span class="amb">debate.</span></h1><p class="lead">Seven perspectives to uncover risks, challenge assumptions and choose your next step.</p><div class="cta"><a class="btn" href="#guia">Get started</a><a class="btn ghost" href="#conselhos">Choose a council</a></div></div><figure><img src="https://linnoff88-dev.github.io/arckhe-7conselho/guia/" alt="7conselho: make better decisions with four AI councils" width="1400" height="788" style="height:auto"></figure></div></header><section id="resumo" class="resumo"><div class="wrap"><span class="chip">At a glance</span><p>7conselho is a free agent kit for analyzing decisions with four themed councils: strategy, AI technology, foresight and business management. It is for creators, professionals and managers who need to compare alternatives before acting. Each council brings together seven analytical profiles and a chair who organizes assessments, critiques and a recommendation with conditions. To use it, open the files in an assistant such as Claude Code or Codex through your subscription and describe your decision.</p></div></section><section id="oque"><div class="wrap"><h2>One question. More than one way to think.</h2><p class="sub">The chair leads. The profiles challenge. You decide with the reasoning in view.</p><div class="grid g3"><div class="card"><h3>Different perspectives</h3><p>Choose a council to match the problem: a business venture, an AI project, a future scenario or a management decision.</p></div><div class="card"><h3>Purposeful disagreement</h3><p>The profiles must identify risks in their own choices. Quick agreement opens the door to defending a competing alternative.</p></div><div class="card"><h3>Conditions for action</h3><p>The conclusion should state what to test, the loss limit and the signal that calls for revisiting the decision. â€œMore data is neededâ€ is a valid answer.</p></div></div></div></section><section id="conselhos"><div class="wrap"><h2>Choose your council</h2><p class="sub">Four councils, seven profiles each. The names are thematic references: the real people do not participate in or endorse the recommendations.</p><article id="original" class="card" style="margin-bottom:20px"><h3>Entrepreneurial strategy</h3><p>Compare options for products, growth, execution and cash flow.</p><ul><li><strong>Jeff Bezos</strong> â€” Strategy</li><li><strong>Paul Graham</strong> â€” Product</li><li><strong>Alex Hormozi</strong> â€” Offer</li><li><strong>Gary Vaynerchuk</strong> â€” Distribution</li><li><strong>Dan Martell</strong> â€” Capacity</li><li><strong>Gino Wickman</strong> â€” Execution</li><li><strong>Warren Buffett</strong> â€” Cash flow</li></ul><p><strong>Which project should you prioritize?</strong> Compare launching a tool, improving the current one or postponing. Provide your audience, observed demand, deadline, team and budget.</p><pre>Read skills/arckhe-7conselho/SKILL.md.
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style><link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-7conselho/" 
+</head><body><nav aria-label="Main navigation"><div class="wrap"><a class="brand" href="#top"><span class="emoji">◉</span> 7conselho</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="#conselhos">Councils</a><a class="sec" href="#guia">How to use</a><span class="lang" aria-label="Language"><a href="../" lang="pt-BR">PT</a><a class="on" href="./" lang="en">EN</a><a href="../es/" lang="es">ES</a></span><button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-7conselho" target="_blank" rel="noopener">GitHub</a></div></div></nav><header class="hero" id="top"><div class="glow"></div><div class="wrap"><div><span class="chip">Free kit · four AI councils</span><h1>Put your decision<br>up for <span class="amb">debate.</span></h1><p class="lead">Seven perspectives to uncover risks, challenge assumptions and choose your next step.</p><div class="cta"><a class="btn" href="#guia">Get started</a><a class="btn ghost" href="#conselhos">Choose a council</a></div></div><figure><img src="https://linnoff88-dev.github.io/arckhe-7conselho/guia/" alt="7conselho: make better decisions with four AI councils" width="1400" height="788" style="height:auto"></figure></div></header><section id="resumo" class="resumo"><div class="wrap"><span class="chip">At a glance</span><p>7conselho is a free agent kit for analyzing decisions with four themed councils: strategy, AI technology, foresight and business management. It is for creators, professionals and managers who need to compare alternatives before acting. Each council brings together seven analytical profiles and a chair who organizes assessments, critiques and a recommendation with conditions. To use it, open the files in an assistant such as Claude Code or Codex through your subscription and describe your decision.</p></div></section><section id="oque"><div class="wrap"><h2>One question. More than one way to think.</h2><p class="sub">The chair leads. The profiles challenge. You decide with the reasoning in view.</p><div class="grid g3"><div class="card"><h3>Different perspectives</h3><p>Choose a council to match the problem: a business venture, an AI project, a future scenario or a management decision.</p></div><div class="card"><h3>Purposeful disagreement</h3><p>The profiles must identify risks in their own choices. Quick agreement opens the door to defending a competing alternative.</p></div><div class="card"><h3>Conditions for action</h3><p>The conclusion should state what to test, the loss limit and the signal that calls for revisiting the decision. â€œMore data is neededâ€ is a valid answer.</p></div></div></div></section><section id="conselhos"><div class="wrap"><h2>Choose your council</h2><p class="sub">Four councils, seven profiles each. The names are thematic references: the real people do not participate in or endorse the recommendations.</p><article id="original" class="card" style="margin-bottom:20px"><h3>Entrepreneurial strategy</h3><p>Compare options for products, growth, execution and cash flow.</p><ul><li><strong>Jeff Bezos</strong> â€” Strategy</li><li><strong>Paul Graham</strong> â€” Product</li><li><strong>Alex Hormozi</strong> â€” Offer</li><li><strong>Gary Vaynerchuk</strong> â€” Distribution</li><li><strong>Dan Martell</strong> â€” Capacity</li><li><strong>Gino Wickman</strong> â€” Execution</li><li><strong>Warren Buffett</strong> â€” Cash flow</li></ul><p><strong>Which project should you prioritize?</strong> Compare launching a tool, improving the current one or postponing. Provide your audience, observed demand, deadline, team and budget.</p><pre>Read skills/arckhe-7conselho/SKILL.md.
 Use the original council to analyze my decision.</pre></article><article id="ia" class="card" style="margin-bottom:20px"><h3>AI technology</h3><p>Choose an architecture, assess prototypes and plan AI adoption.</p><ul><li><strong>Andrew Ng</strong> â€” Applications and data</li><li><strong>Fei-Fei Li</strong> â€” Human-centered AI</li><li><strong>Andrej Karpathy</strong> â€” Engineering and practical understanding</li><li><strong>Yann LeCun</strong> â€” Architectures and learning</li><li><strong>Geoffrey Hinton</strong> â€” Learning and limitations</li><li><strong>Yoshua Bengio</strong> â€” Safety and uncertainty</li><li><strong>Demis Hassabis</strong> â€” Research and scientific validation</li></ul><p><strong>Which AI solution should you adopt?</strong> Compare simple automation, an assistant with human review and a more autonomous agent. Provide the task, data, quality metrics and cost.</p><pre>Read skills/arckhe-7conselho/SKILL.md.
 Use the ia council to analyze my decision.</pre></article><article id="futuro" class="card" style="margin-bottom:20px"><h3>Foresight</h3><p>Explore scenarios, signs of change and decisions that hold up under uncertainty.</p><ul><li><strong>Amy Webb</strong> â€” Strategic foresight</li><li><strong>Jane McGonigal</strong> â€” Simulation and preparation</li><li><strong>Kevin Kelly</strong> â€” Adoption and network effects</li><li><strong>Ray Kurzweil</strong> â€” Technology trajectories</li><li><strong>Peter Diamandis</strong> â€” Opportunities and experimentation</li><li><strong>Yuval Noah Harari</strong> â€” Institutions and social impacts</li><li><strong>Donella Meadows</strong> â€” Systems and consequences</li></ul><p><strong>How can you prepare for change?</strong> Compare investing now, running a pilot or waiting. Define the time horizon, uncertainties and signals that would make you change plans.</p><pre>Read skills/arckhe-7conselho/SKILL.md.
 Use the futuro council to analyze my decision.</pre></article><article id="gestao" class="card" style="margin-bottom:20px"><h3>Business management</h3><p>Make decisions on strategy, quality, teams and business execution.</p><ul><li><strong>Peter Drucker</strong> â€” Effectiveness and purpose</li><li><strong>W. Edwards Deming</strong> â€” Quality and systems</li><li><strong>Michael Porter</strong> â€” Strategy and differentiation</li><li><strong>Clayton Christensen</strong> â€” Innovation and nonconsumption</li><li><strong>Jim Collins</strong> â€” Discipline and consistency</li><li><strong>Amy Edmondson</strong> â€” Learning and psychological safety</li><li><strong>Andy Grove</strong> â€” Operations and inflection points</li></ul><p><strong>How can you improve operations?</strong> Compare hiring, reorganizing the process or automating. Describe the bottleneck, available hours, quality and accountability for delivery.</p><pre>Read skills/arckhe-7conselho/SKILL.md.
@@ -104,6 +135,47 @@ Goal: I will provide the success metric.
 Data: I will provide current volume, errors and hours spent.
 Limits: I will provide budget, deadline and team.
 Before voting, ask for any missing essential data.</pre><p>The complete template is at <a href="https://github.com/linnoff88-dev/arckhe-7conselho/blob/main/templates/briefing.md">templates/briefing.md</a> (in Portuguese).</p></div></div><div class="step"><div class="b">3</div><div><h3>Read the arguments and choose a test</h3><p>The chair records the assessments, critiques, votes and report in the <code>sessoes/</code> folder. Check the assumptions and assign responsibility for the next experiment.</p><pre>Show the main disagreement, the missing data
-and the condition that would make the council change its recommendation.</pre></div></div></div></section><section id="limites"><div class="wrap"><h2>What this version provides</h2><div class="grid g2"><div class="card"><h3>Available in the kit</h3><p>A chair in Markdown, 28 profiles, a choice of four councils, a briefing and instructions for recording three rounds and a report. Guide in Portuguese, English and Spanish; agent files in Portuguese.</p></div><div class="card"><h3>Future developments</h3><p>An in-depth collection of each specialistâ€™s work, evaluation against real decisions, a history dashboard and PDF export. These features are not yet implemented.</p></div></div><p class="mut">Scores compare alternatives; they do not measure the chance of success. The council can abstain or recommend postponing. Recommendations do not automatically execute business actions.</p></div></section><section id="fontes"><div class="wrap"><h2>References and transparency</h2><p class="sub">The new profiles include initial public references from authors, institutions or publishers. The questions and analysis rules are original work. The original council is based on the focus areas described in the creation brief.</p><p><a href="https://github.com/linnoff88-dev/arckhe-7conselho/blob/main/skills/arckhe-7conselho/references/conselhos.md">View the 28 profiles and their references (in Portuguese)</a></p><p class="mut">References reviewed: 14/10/2026. This version does not reproduce an extensive collection of the specialistsâ€™ work. External content should be checked again when a current claim is decisive.</p></div></section><footer><div class="wrap"><span class="pill">v0.2.0</span><span class="pill">Markdown</span><span class="pill">PT · EN · ES</span><p>7conselho · Free and open content · <a href="https://github.com/linnoff88-dev/arckhe-7conselho">Code and agents</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p></div></footer><script>
+and the condition that would make the council change its recommendation.</pre></div></div></div></section><section id="limites"><div class="wrap"><h2>What this version provides</h2><div class="grid g2"><div class="card"><h3>Available in the kit</h3><p>A chair in Markdown, 28 profiles, a choice of four councils, a briefing and instructions for recording three rounds and a report. Guide in Portuguese, English and Spanish; agent files in Portuguese.</p></div><div class="card"><h3>Future developments</h3><p>An in-depth collection of each specialistâ€™s work, evaluation against real decisions, a history dashboard and PDF export. These features are not yet implemented.</p></div></div><p class="mut">Scores compare alternatives; they do not measure the chance of success. The council can abstain or recommend postponing. Recommendations do not automatically execute business actions.</p></div></section><section id="fontes"><div class="wrap"><h2>References and transparency</h2><p class="sub">The new profiles include initial public references from authors, institutions or publishers. The questions and analysis rules are original work. The original council is based on the focus areas described in the creation brief.</p><p><a href="https://github.com/linnoff88-dev/arckhe-7conselho/blob/main/skills/arckhe-7conselho/references/conselhos.md">View the 28 profiles and their references (in Portuguese)</a></p><p class="mut">References reviewed: 14/10/2026. This version does not reproduce an extensive collection of the specialistsâ€™ work. External content should be checked again when a current claim is decisive.</p></div></section><footer><div class="wrap"><span class="pill">v0.2.0</span><span class="pill">Markdown</span><span class="pill">PT · EN · ES</span><p>7conselho · Free and open content · <a href="https://github.com/linnoff88-dev/arckhe-7conselho">Code and agents</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){const button=document.getElementById('themeToggle');let light=false;try{light=localStorage.getItem('7conselho-theme')==='light'}catch(e){}function render(){document.body.classList.toggle('light',light);button.textContent=light?'â˜€️':'ðŸŒ™';button.setAttribute('aria-pressed',String(light))}render();button.addEventListener('click',function(){light=!light;render();try{localStorage.setItem('7conselho-theme',light?'light':'dark')}catch(e){}})})();
-</script></body></html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
