@@ -1,6 +1,6 @@
 ﻿# 7conselho
 
-**[Português](README.md) Â· [English](README.en.md) Â· [Espaê±ol](README.es.md)**
+**[Português](README.md) · [English](README.en.md) · [Espaê±ol](README.es.md)**
 
 [![7conselho](https://linnoff88-dev.github.io/arckhe-7conselho/guia/)](https://linnoff88-dev.github.io/arckhe-7conselho/
 
