@@ -68,7 +68,7 @@ Referência visual: **guia ARCKHÉ AI dark âmbar**. Documento extraído do HTML
 
 ## Colors
 
-O âmbar primário marca títulos destacados, links, números e chamadas de ação. O azul céu identifica ARCKHÉ AI.CLUB. Fundos quase pretos, superfícies discretamente mais claras e divisórias sutis sustentam a leitura; texto secundário usa cinza.
+O âmbar primário marca títulos destacados, links, números e chamadas de ação. O azul céu identifica ARCKHÉ AI. Fundos quase pretos, superfícies discretamente mais claras e divisórias sutis sustentam a leitura; texto secundário usa cinza.
 
 O tema claro troca os tokens do corpo por fundos claros, texto escuro e acentos mais escuros. Blocos de código continuam escuros. A navegação clara recebe explicitamente `background:rgba(246,247,249,.96)` para manter contraste: esse é o override deliberado ao CSS do template.
 
@@ -96,7 +96,7 @@ Cantos arredondados moderados distinguem botões, blocos de código, cartões e 
 
 - **Botão principal:** fundo âmbar, texto escuro e Sora semibold. A abertura oferece “Começar a usar”; a alternativa tem fundo transparente e borda discreta.
 - **Cartões:** superfície própria, borda sutil e títulos compactos. Os cartões de conselho agrupam perfis, aplicação e exemplo de pedido; não são controles de execução.
-- **Navegação:** marca, ARCKHÉ AI.CLUB azul, PRO, âncoras, idiomas, tema e GitHub. O idioma atual tem fundo âmbar translúcido. Links de seção clareiam no hover; o botão de tema ganha borda âmbar.
+- **Navegação:** marca, ARCKHÉ AI azul, PRO, âncoras, idiomas, tema e GitHub. O idioma atual tem fundo âmbar translúcido. Links de seção clareiam no hover; o botão de tema ganha borda âmbar.
 - **Tema:** botão com lua/sol e estado `aria-pressed`; preferência persistida em `localStorage` sob `7conselho-theme`.
 - **Passos e código:** número âmbar à esquerda, instrução à direita e bloco escuro monoespaçado. Não há formulário, chat nem botão para chamar um modelo.
 - **Ilustrações:** banner na abertura e diagrama visual do fluxo; versões por idioma acompanham os textos das páginas.
